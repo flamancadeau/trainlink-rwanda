@@ -1,0 +1,21 @@
+# Node.js dependencies
+/node_modules/
+
+# TypeScript output directory
+/dist/
+
+# Environment variables (don't commit sensitive information)
+.env
+
+# Logs
+*.log
+npm-debug.log*
+
+# IDE/Editor specific files (VSCode, etc.)
+.vscode/
+.idea/
+
+
+
+# Optional build directories
+/build/
